@@ -1,0 +1,225 @@
+/* Genel Sayfa Ayarları */
+body {
+    /* Daha estetik ve modern bir yazı tipi seçtik */
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    line-height: 1.6; 
+    background-color: #fcf8f5; /* Çok hafif bir krem tonu - Takıları ön plana çıkarır */
+    color: #333; /* Genel yazı rengi */
+}
+
+/* Üst Menü (Navbar) Tasarımı */
+.navbar {
+    display: flex; /* Esnek kutu yapısı - [cite: 19] */
+    justify-content: space-between; /* Logo sola, menü sağa - [cite: 9] */
+    align-items: center; 
+    background-color: #2d2d2d; /* Şık bir antrasit siyah */
+    color: #fff; 
+    padding: 15px 8%; /* Sağdan soldan biraz daha fazla pay bıraktık */
+    border-bottom: 3px solid #e5b4a2; /* Alt kısma Rose Gold ince bir çizgi ekledik */
+}
+
+/* Logo Stili */
+.logo {
+    font-size: 28px; 
+    font-weight: bold; 
+    letter-spacing: 2px; /* Harf aralarını biraz açarak lüks bir hava verdik */
+    color: #e5b4a2; /* Rose Gold rengi */
+    font-family: Georgia, serif; /* Logo kısmını daha klasik bir font yaptık */
+}
+
+/* Menü Linkleri */
+.nav-links {
+    display: flex; 
+    list-style: none; 
+    margin: 0; 
+    padding: 0;
+}
+
+.nav-links li {
+    margin-left: 25px; 
+}
+
+.nav-links a {
+    color: #fff; 
+    text-decoration: none; 
+    font-size: 14px;
+    text-transform: uppercase; /* Harfleri büyük yaparak daha kurumsal bir hava kattık */
+    transition: 0.3s; /* Renk geçişini yumuşattık */
+}
+
+/* Mouse ile üzerine gelince Rose Gold olsun */
+.nav-links a:hover {
+    color: #e5b4a2; 
+}
+
+/* Karşılama Alanı (Hero Bölümü) */
+.hero {
+    height: 75vh; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    /* Yumuşak bir geçişli arka plan rengi */
+    background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), url('../img/arka-plan.jpg');
+    background-size: cover;
+    text-align: center; 
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 56px; 
+    font-family: Georgia, serif;
+    color: #2d2d2d; 
+    margin-bottom: 10px;
+}
+
+/* Estetik Buton Tasarımı */
+.btn {
+    background-color: #2d2d2d; 
+    color: #e5b4a2; /* Buton yazısı Rose Gold */
+    padding: 15px 35px; 
+    text-decoration: none; 
+    border: 1px solid #e5b4a2; /* İnce Rose Gold çerçeve */
+    font-weight: bold; 
+    transition: 0.4s;
+}
+
+/* Butonun üzerine gelince renkler yer değişsin */
+.btn:hover {
+    background-color: #e5b4a2; 
+    color: #fff; 
+}
+
+/* Alt Bilgi (Footer) */
+footer {
+    text-align: center; 
+    padding: 30px; 
+    background-color: #2d2d2d; 
+    color: #e5b4a2; 
+    font-size: 13px;
+}
+
+/* Mobil Uyumluluk - [cite: 10] */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column; 
+        padding: 20px;
+    }
+    
+    .nav-links {
+        margin-top: 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+
+/* Ürünler Sayfası Başlığı */
+.page-title {
+    text-align: center;
+    margin-top: 40px;
+    color: #2d2d2d;
+    font-family: Georgia, serif;
+}
+
+/* Ürünleri Yan Yana Dizen Ana Kutu (Flexbox) - */
+.product-container {
+    display: flex; /* Elemanları yan yana dizer */
+    justify-content: center; /* Kartları sayfada ortalar */
+    flex-wrap: wrap; /* Ekran daralınca sığmayan kartları bir alt satıra indirir (Mobil uyum için) */
+    gap: 30px; /* Kartların arasındaki boşluk */
+    padding: 40px 5%;
+}
+
+/* Tek Bir Ürün Kartının Kutusu */
+.product-card {
+    background-color: #fff;
+    border: 1px solid #e5b4a2; /* Logodaki Rose Gold çerçeve */
+    width: 280px; /* Kartların sabit genişliği */
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05); /* Çok hafif, doğal bir gölge */
+}
+
+/* Kartın İçindeki Resim Ayarı */
+.product-img {
+    width: 100%; /* Resim kartın genişliğine otomatik sığsın */
+    height: 250px; /* Resimlerin boyu eşit olsun */
+    object-fit: cover; /* Resim yamulmadan kutuyu doldursun */
+    background-color: #f9f9f9; /* Resim yokken arkada duracak hafif gri alan */
+}
+
+/* Ürün Fiyatı */
+.price {
+    color: #e5b4a2; /* Rose Gold fiyat rengi */
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Kartın İçindeki İncele Butonu */
+.card-btn {
+    display: block; /* Butonun tüm satırı kaplamasını sağlar */
+    background-color: #2d2d2d;
+    color: #fff;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Butonun üzerine gelince rengi değişsin */
+.card-btn:hover {
+    background-color: #e5b4a2;
+    color: #fff;
+}
+
+/* Ürün Detay Sayfası Yerleşimi (Flexbox) */
+.detail-container {
+    display: flex; /* İçerikleri yan yana dizer */
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px; /* Görsel ile yazı arasındaki boşluk */
+    padding: 50px 10%;
+    flex-wrap: wrap; /* Mobilde alt alta gelmesini sağlar */
+}
+
+.detail-image {
+    flex: 1; /* Görsel kutusu alanın yarısını kaplar */
+    min-width: 300px;
+}
+
+.detail-info {
+    flex: 1; /* Bilgi kutusu alanın diğer yarısını kaplar */
+    min-width: 300px;
+}
+
+.detail-price {
+    font-size: 28px;
+    color: #e5b4a2;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* Sepet Tablosu Stili */
+.cart-table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+.cart-table th, .cart-table td {
+    border: 1px solid #e5b4a2;
+    padding: 15px;
+    text-align: center;
+}
+
+/* İletişim Formu Kutusu */
+.contact-container {
+    width: 50%;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #e5b4a2;
+}

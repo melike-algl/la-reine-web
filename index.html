@@ -1,0 +1,44 @@
+<!DOCTYPE html> <!-- Tarayıcıya bu belgenin modern bir HTML5 belgesi olduğunu bildirir -->
+<html lang="tr"> <!-- Sitenin varsayılan dilinin Türkçe olduğunu belirtir -->
+<head>
+    <meta charset="UTF-8"> <!-- Türkçe karakterlerin (ş, ç, ğ, ü, ı, ö) düzgün görünmesini sağlar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Sitenin telefon ve tablet ekranlarına uyumlu açılmasını sağlar -->
+    <title>La Reine | Ana Sayfa</title> <!-- Tarayıcı sekmesinde görünecek olan site başlığı -->
+    
+    <!-- styles klasörünün içindeki style.css harici stil dosyamızı bu sayfaya bağlıyoruz -->
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <!-- Üst Menü Alanı: Tüm sayfalarda ortak yerleşim (layout) olarak kullanılacak -->
+    <nav class="navbar">
+        <!-- Sitenin sol üst köşesinde görünecek logo alanı -->
+        <div class="logo">La Reine</div>
+        
+        <!-- Menü linklerinin listesi -->
+        <ul class="nav-links">
+            <!-- href kısımları tıklanınca hangi sayfaya gidileceğini belirler -->
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="pages/urunler.html">Ürünler</a></li>
+            <li><a href="pages/sepet.html">Sepetim</a></li>
+            <li><a href="pages/iletisim.html">İletişim</a></li>
+        </ul>
+    </nav>
+
+    <!-- Ana Sayfa Karşılama Alanı (Büyük görsel veya tanıtım alanı) -->
+    <header class="hero">
+        <h1>Işıltınızı Keşfedin</h1> <!-- Sayfanın ana büyük başlığı -->
+        <p>En özel tasarımlar sizleri bekliyor.</p> <!-- Alt tanıtım yazısı -->
+        <!-- Kullanıcıyı ürün listeleme sayfasına yönlendiren buton -->
+        <a href="pages/urunler.html" class="btn">Alışverişe Başla</a>
+    </header>
+
+    <!-- Alt Bilgi Alanı: Tüm sayfalarda ortak olacak footer alanı -->
+    <footer>
+        <p>&copy; 2026 La Reine - Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <!-- scripts klasörünün içindeki myscript.js harici javascript dosyamızı sayfaya bağlıyoruz -->
+    <script src="scripts/myscript.js"></script>
+</body>
+</html>
